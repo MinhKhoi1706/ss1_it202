@@ -1,0 +1,19 @@
+hình chữ nhật dung cho các thực thể
+STUDENTS
+LOAN_CARDS
+BOOKS
+LOAN_DETAILS
+
+hình thoi
+Borrows
+Contains
+Includes
+
+hình oval dung cho các thuộc tính
+StudentID
+Name
+BorrowDate
+Status
+ReturnDate
+BookID 
+Title

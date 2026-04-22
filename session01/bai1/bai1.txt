@@ -1,0 +1,1 @@
+authors là thuộc tính thì mỗi cuốn sách phải lưu lại toàn bộ thông tin của tác giả gây tốn bộ nhớ, dữ lieu bị lặp lại
